@@ -9,7 +9,7 @@ export default {
   ios: { icon: './assets/images/icon.png' },
   android: {
     package: 'com.makkiyyah',
-    versionCode: 3,
+    versionCode: 4,
     icon: './assets/images/icon.png',
     adaptiveIcon: {
       foregroundImage: './assets/images/icon.png',
